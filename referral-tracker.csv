@@ -1,0 +1,4 @@
+date,company,role,contact_alias,channel,message_count,reply_received,last_message_date,status,notes
+2026-01-05,Example Payments Co,Product Analyst,contact-a,professional-network,1,yes,2026-01-05,referred,SYNTHETIC example row - delete before use
+2026-01-06,Example Health Co,Data Analyst,contact-b,professional-network,1,no,2026-01-06,awaiting-reply,SYNTHETIC example row - one-touch rule applies
+2026-01-07,Example Retail Co,Growth Analyst,contact-c,email,1,yes,2026-01-07,thanked,SYNTHETIC example row - delete before use

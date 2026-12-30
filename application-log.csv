@@ -1,0 +1,4 @@
+date,company,role,tier,status,resume_version,channel,notes
+2026-01-05,Example Payments Co,Product Analyst,A,applied,resume-v3-payments,referral,SYNTHETIC example row - delete before use
+2026-01-06,Example Health Co,Data Analyst,B,applied,resume-v2-general,company-site,SYNTHETIC example row - direct plus one nudge
+2026-01-07,Example Logistics Co,Operations Manager,C,dropped,none,none,SYNTHETIC example row - Tier C logged not applied
